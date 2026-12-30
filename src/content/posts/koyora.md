@@ -26,8 +26,8 @@ Everything runs right inside your browser (no login needed, saved locally on you
 
 <div style="margin: 1.5rem 0 0.75rem; border-radius: 16px; overflow: hidden; border: 1px solid rgba(180, 162, 138, 0.35); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14); background: #FAF6F0;">
   <iframe
-    src="/koyora/"
-    title="Koyora — Interactive Web Prototype"
+    src="https://koyora.maamusa.co"
+    title="Koyora — Quiet Pages Across Borders"
     width="100%"
     height="740"
     loading="lazy"
@@ -37,7 +37,7 @@ Everything runs right inside your browser (no login needed, saved locally on you
 </div>
 
 <p style="text-align: center; font-size: 0.9rem; opacity: 0.8; margin-top: 0.5rem;">
-  <a href="/koyora/" target="_blank" rel="noopener">Open Koyora full screen ↗</a>
+  <a href="https://koyora.maamusa.co" target="_blank" rel="noopener">Open Koyora full screen ↗</a>
 </p>
 
 ---
