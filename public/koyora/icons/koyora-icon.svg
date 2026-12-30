@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Koyora">
+  <rect width="512" height="512" rx="112" fill="#FAF6F0"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#E5DCD0" stroke-width="4" stroke-dasharray="10 10"/>
+  <!-- Folded linen diary page -->
+  <path d="M126 146 L386 146 L386 366 Q256 392 126 366 Z" fill="#F1E8DC" stroke="#DFD5C7" stroke-width="5"/>
+  <line x1="166" y1="202" x2="346" y2="202" stroke="#D9CFC3" stroke-width="5" stroke-linecap="round"/>
+  <line x1="166" y1="242" x2="346" y2="242" stroke="#D9CFC3" stroke-width="5" stroke-linecap="round"/>
+  <line x1="166" y1="282" x2="294" y2="282" stroke="#D9CFC3" stroke-width="5" stroke-linecap="round"/>
+  <!-- Terracotta bookmark ribbon -->
+  <path d="M332 108 H366 V186 L349 170 L332 186 Z" fill="#C46D53"/>
+  <!-- Terracotta wax seal -->
+  <circle cx="256" cy="316" r="56" fill="#C46D53"/>
+  <circle cx="256" cy="316" r="44" fill="none" stroke="#F7EAE3" stroke-width="3" stroke-opacity="0.7"/>
+  <!-- Minimalist leaf / page emblem -->
+  <path d="M256 286 C236 298 232 326 256 344 C280 326 276 298 256 286 Z" fill="#FAF6F0"/>
+  <line x1="256" y1="296" x2="256" y2="338" stroke="#C46D53" stroke-width="3" stroke-linecap="round"/>
+</svg>

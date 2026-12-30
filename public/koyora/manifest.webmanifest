@@ -1,0 +1,32 @@
+{
+  "name": "Koyora — Quiet Pages Across Borders",
+  "short_name": "Koyora",
+  "description": "A tactile digital diary and calm global penpal network. Tear a page, seal it gently, and meet 5 kindred strangers each morning.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6F0",
+  "theme_color": "#FAF6F0",
+  "categories": ["lifestyle", "social", "health", "wellness"],
+  "icons": [
+    {
+      "src": "./icons/koyora-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
